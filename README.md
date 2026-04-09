@@ -48,16 +48,19 @@ Zabezpieczenie na wypadek nieprzewidzianych zdarzeń.
 
 ---
 
+---
+
 ## 📸 Zrzuty ekranu
 
-Ze względu na zaimplementowane mechanizmy bezpieczeństwa (`FLAG_SECURE`), system Android blokuje możliwość wykonywania zrzutów ekranu oraz nagrywania wewnątrz Skarbca. Poniżej prezentujemy jedynie "publiczną" część aplikacji.
+> **🔒 Notatka bezpieczeństwa:** Wersja produkcyjna aplikacji posiada aktywną flagę `FLAG_SECURE`, która całkowicie blokuje możliwość robienia zrzutów ekranu oraz nagrywania ekranu na poziomie jądra systemu Android. Poniższe zdjęcia pochodzą ze specjalnej wersji deweloperskiej uruchomionej na emulatorze w celach demonstracyjnych.
 
 <p align="center">
-  <img src="link_do_zdjecia_kalkulatora.png" width="250" alt="Widok kalkulatora">
-  
-  <img src="link_do_grafiki_zablokowane.png" width="250" alt="Widok skarbca zablokowany">
+<img width="334" height="745" alt="fake_screen" src="https://github.com/user-attachments/assets/d8146f45-e311-475c-9fef-c83961d711a1" />
+<img width="315" height="617" alt="view_secret" src="https://github.com/user-attachments/assets/0e915606-a379-461e-b364-b8e3be85a0b1" />
+
 </p>
 
+---
 > *"Prywatność oznacza, że nikt – nawet Ty sam w trybie debugowania – nie może podejrzeć Twoich sekretów."*
 
 ---
