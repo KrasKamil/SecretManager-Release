@@ -55,8 +55,9 @@ Zabezpieczenie na wypadek nieprzewidzianych zdarzeń.
 > **🔒 Notatka bezpieczeństwa:** Wersja produkcyjna aplikacji posiada aktywną flagę `FLAG_SECURE`, która całkowicie blokuje możliwość robienia zrzutów ekranu oraz nagrywania ekranu na poziomie jądra systemu Android. Poniższe zdjęcia pochodzą ze specjalnej wersji deweloperskiej uruchomionej na emulatorze w celach demonstracyjnych.
 
 <p align="center">
-<img width="334" height="745" alt="fake_screen" src="https://github.com/user-attachments/assets/d8146f45-e311-475c-9fef-c83961d711a1" />
-<img width="315" height="617" alt="view_secret" src="https://github.com/user-attachments/assets/0e915606-a379-461e-b364-b8e3be85a0b1" />
+<img width="333" height="737" alt="fake_screen" src="https://github.com/user-attachments/assets/d8146f45-e311-475c-9fef-c83961d711a1" />
+
+<img width="333" height="737" alt="viewsecret" src="https://github.com/user-attachments/assets/670cb232-4e3a-4593-8e15-3e0e0e33495b" />
 
 </p>
 
